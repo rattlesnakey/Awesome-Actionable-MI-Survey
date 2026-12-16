@@ -78,10 +78,7 @@ footer a{color:var(--accent)}
 .cite pre .k{color:var(--accent)}
 
 /* Author card */
-.author{margin-top:34px;padding-top:26px;border-top:1px solid var(--line);
-  display:flex;gap:20px;align-items:flex-start}
-.author img.avatar{width:84px;height:84px;border-radius:12px;object-fit:cover;
-  border:1px solid var(--line);flex:0 0 auto}
+.author{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
 .author .who{min-width:0}
 .author .name{font-size:20px;font-weight:700;margin:0 0 4px}
 .author .name a{color:#2f6fde;text-decoration:underline}
@@ -92,10 +89,9 @@ footer a{color:var(--accent)}
 .author .socials a:hover{text-decoration:underline}
 .author .socials i{font-size:15px}
 .author .socials img{width:15px;height:15px}
-.author .hello{margin:0 0 18px;color:var(--fg);font-size:14.5px;line-height:1.75}
+.author .hello{margin:0 0 18px;color:var(--fg);font-size:14.5px;line-height:1.75;max-width:900px}
 .author .copy{color:var(--muted);font-size:13px;margin:0}
 .author .copy a{color:#2f6fde}
-@media (max-width:640px){ .author{flex-direction:column} }
 @media (max-width:820px){
   thead{display:none}
   tbody td{display:block;border:none;padding:3px 0}
@@ -109,7 +105,6 @@ footer a{color:var(--accent)}
   <h1>🔎 Locate, Steer, and Improve: Actionable Mechanistic Interpretability in LLMs</h1>
   <p class="sub">A practical survey of Actionable MI — interactive paper explorer</p>
   <div class="badges">
-    <a class="badge red" href="https://arxiv.org/pdf/2601.14004"><span>PDF</span><b>Download</b></a>
     <a class="badge" href="https://arxiv.org/abs/2601.14004"><span>arXiv</span><b>2601.14004</b></a>
     <a class="badge" href="https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey"><span>Curated Paper List</span><b id="totalBadge">— papers</b></a>
     <a class="badge gray" href="https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey/stargazers"><span>GitHub</span><b>Stars</b></a>
@@ -156,7 +151,6 @@ year={2026}
 </section>
 
 <section class="author">
-  <img class="avatar" src="https://rattlesnakey.github.io/images/personal-image2.jpg" alt="Hengyuan Zhang">
   <div class="who">
     <p class="name"><a href="https://rattlesnakey.github.io/" target="_blank" rel="noopener">Hengyuan Zhang</a></p>
     <p class="affil">The University of Hong Kong · Electrical and Computer Engineering · <a href="https://hku-ngai.github.io/" target="_blank" rel="noopener">Ngai Lab</a></p>
@@ -169,7 +163,7 @@ year={2026}
       <a href="https://www.xiaohongshu.com/user/profile/5b436cc5f7e8b976f413343f" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/xiaohongshu/FF2442" alt=""> Rednote</a>
       <a href="https://space.bilibili.com/14709944" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/bilibili/FB7299" alt=""> Bilibili</a>
     </div>
-    <p class="hello">Feel free to say hello! 👋 If you're new to LLMs, I'd be happy to share what I've learned. If my research interests you, I'd love to hear your ideas for collaboration. I'm also keen to work with experienced researchers on challenging questions and take responsibility for a key part of the project.</p>
+    <p class="hello">Thanks for stopping by! 👋 I work on making language models more transparent and more useful — figuring out what happens inside them, and turning that understanding into concrete improvements. If any of this overlaps with what you're working on, I'd be glad to hear from you: whether it's a question about the survey, an idea for a joint project, or an open problem you think is worth chasing. Always happy to talk research.</p>
     <p class="copy">© 2026 <a href="https://rattlesnakey.github.io/" target="_blank" rel="noopener">Hengyuan Zhang</a> &nbsp;·&nbsp; Last updated 16 Dec 2026</p>
   </div>
 </section>
