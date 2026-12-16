@@ -2,9 +2,9 @@
 
 <div align="center">
 
-[![PDF](https://img.shields.io/badge/PDF-Download-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://arxiv.org/pdf/2601.14004) [![Status](https://img.shields.io/badge/STATUS-Active-brightgreen?style=for-the-badge)]() [![arXiv](https://img.shields.io/badge/arXiv-2601.14004v1-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2601.14004)
+[![Status](https://img.shields.io/badge/STATUS-Active-brightgreen?style=for-the-badge)]() [![arXiv](https://img.shields.io/badge/arXiv-2601.14004v1-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2601.14004)
 
-[![Curated Paper List](https://img.shields.io/badge/Curated_Paper_List-421_papers-2a9d8f?style=for-the-badge)](https://rattlesnakey.github.io/Awesome-Actionable-MI-Survey/) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Website](https://img.shields.io/badge/Website-421_papers-2a9d8f?style=for-the-badge&logo=githubpages&logoColor=white)](https://rattlesnakey.github.io/Awesome-Actionable-MI-Survey/) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/rattlesnakey/Awesome-Actionable-MI-Survey?style=social)](https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey/stargazers)
 
 </div>
@@ -44,7 +44,7 @@ Mechanistic Interpretability (MI) has evolved from merely observing model intern
 
 ## 🔥 Latest News
 - **[2026-12-16]** We have added **189 new papers** to the paper list, bringing the curated collection to **421 papers**! The additions span safety & reliability, reasoning, knowledge management, multilingualism, efficiency, and more. 🎉
-- **[2026-12-16]** We launched an interactive paper explorer website: [**rattlesnakey.github.io/Awesome-Actionable-MI-Survey**](https://rattlesnakey.github.io/Awesome-Actionable-MI-Survey/) — search, filter and browse all papers by application, object, localizing method, and steering method. 🌐
+- **[2026-12-16]** We launched an interactive paper explorer website: [**Awesome-Actionable-MI-Survey Explorer**](https://rattlesnakey.github.io/Awesome-Actionable-MI-Survey/) — search, filter and browse all papers by application, object, localizing method, and steering method. 🌐
 - **[2026-03-28]** We have significantly updated our paper list with **18 new papers**! These additions cover the latest advancements in reasoning steering, knowledge editing, efficient inference, and more. 🚀
 - **[2026-1-21]** Our paper is available on arXiv! Check it out [here](https://arxiv.org/abs/2601.14004).
 - **[2026-1-20]** This repository is created to track the latest progress in Actionable MI.

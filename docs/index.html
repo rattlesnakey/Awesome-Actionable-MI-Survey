@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Actionable Mechanistic Interpretability — Paper Explorer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 :root{
   --bg:#ffffff; --fg:#1f2328; --muted:#656d76; --line:#d8dee4; --soft:#f6f8fa;
@@ -62,6 +63,39 @@ td.t a:hover{color:var(--accent);text-decoration:underline}
 .empty{padding:40px;text-align:center;color:var(--muted)}
 footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center}
 footer a{color:var(--accent)}
+
+/* BibTeX */
+.cite{margin-top:34px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cite-head{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:12px 16px;border-bottom:1px solid var(--line);background:var(--soft)}
+.cite-head h2{margin:0;font-size:16px}
+.copybtn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);
+  background:var(--bg);color:var(--fg);border-radius:7px;padding:7px 13px;font-size:13px;
+  font-weight:600;cursor:pointer}
+.copybtn:hover{border-color:var(--accent);color:var(--accent)}
+.cite pre{margin:0;padding:16px;overflow-x:auto;font-size:12.5px;line-height:1.65;
+  font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;color:var(--fg)}
+.cite pre .k{color:var(--accent)}
+
+/* Author card */
+.author{margin-top:34px;padding-top:26px;border-top:1px solid var(--line);
+  display:flex;gap:20px;align-items:flex-start}
+.author img.avatar{width:84px;height:84px;border-radius:12px;object-fit:cover;
+  border:1px solid var(--line);flex:0 0 auto}
+.author .who{min-width:0}
+.author .name{font-size:20px;font-weight:700;margin:0 0 4px}
+.author .name a{color:#2f6fde;text-decoration:underline}
+.author .affil{color:#2f6fde;margin:0 0 14px;font-size:14.5px}
+.author .affil a{color:#2f6fde}
+.author .socials{display:flex;flex-wrap:wrap;gap:16px;margin:0 0 16px;font-size:14px}
+.author .socials a{display:inline-flex;align-items:center;gap:6px;color:#2f6fde;text-decoration:none}
+.author .socials a:hover{text-decoration:underline}
+.author .socials i{font-size:15px}
+.author .socials img{width:15px;height:15px}
+.author .hello{margin:0 0 18px;color:var(--fg);font-size:14.5px;line-height:1.75}
+.author .copy{color:var(--muted);font-size:13px;margin:0}
+.author .copy a{color:#2f6fde}
+@media (max-width:640px){ .author{flex-direction:column} }
 @media (max-width:820px){
   thead{display:none}
   tbody td{display:block;border:none;padding:3px 0}
@@ -107,6 +141,38 @@ footer a{color:var(--accent)}
   </table>
   <div class="empty" id="empty" hidden>No papers match the current filters.</div>
 </div>
+
+<section class="cite" id="cite">
+  <div class="cite-head">
+    <h2>Cite this survey</h2>
+    <button class="copybtn" id="copyBib" type="button"><i class="fa-regular fa-copy"></i> <span>Copy BibTeX</span></button>
+  </div>
+  <pre id="bibtex">@article{zhang2026locate,
+title={Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models},
+author={Zhang, Hengyuan and Zhang, Zhihao and Wang, Mingyang and Su, Zunhai and Wang, Yiwei and Wang, Qianli and Yuan, Shuzhou and Nie, Ercong and Duan, Xufeng and Xue, Qibo and others},
+journal={arXiv preprint arXiv:2601.14004},
+year={2026}
+}</pre>
+</section>
+
+<section class="author">
+  <img class="avatar" src="https://rattlesnakey.github.io/images/personal-image2.jpg" alt="Hengyuan Zhang">
+  <div class="who">
+    <p class="name"><a href="https://rattlesnakey.github.io/" target="_blank" rel="noopener">Hengyuan Zhang</a></p>
+    <p class="affil">The University of Hong Kong · Electrical and Computer Engineering · <a href="https://hku-ngai.github.io/" target="_blank" rel="noopener">Ngai Lab</a></p>
+    <div class="socials">
+      <a href="mailto:hengyuan.zhang88@gmail.com"><i class="fa-regular fa-envelope"></i> Email</a>
+      <a href="https://github.com/rattlesnakey" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+      <a href="https://scholar.google.com/citations?user=VA3G0FwAAAAJ&amp;hl" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
+      <a href="https://www.linkedin.com/in/hengyuanzhang88/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      <a href="https://rattlesnakey.github.io/images/wechat.png" target="_blank" rel="noopener"><i class="fa-brands fa-weixin"></i> WeChat</a>
+      <a href="https://www.xiaohongshu.com/user/profile/5b436cc5f7e8b976f413343f" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/xiaohongshu/FF2442" alt=""> Rednote</a>
+      <a href="https://space.bilibili.com/14709944" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/bilibili/FB7299" alt=""> Bilibili</a>
+    </div>
+    <p class="hello">Feel free to say hello! 👋 If you're new to LLMs, I'd be happy to share what I've learned. If my research interests you, I'd love to hear your ideas for collaboration. I'm also keen to work with experienced researchers on challenging questions and take responsibility for a key part of the project.</p>
+    <p class="copy">© 2026 <a href="https://rattlesnakey.github.io/" target="_blank" rel="noopener">Hengyuan Zhang</a> &nbsp;·&nbsp; Last updated 16 Dec 2026</p>
+  </div>
+</section>
 
 <footer>
   Data source: <a href="https://github.com/rattlesnakey/Awesome-Actionable-MI-Survey">Awesome-Actionable-MI-Survey</a> ·
@@ -185,6 +251,25 @@ fetch('papers.json').then(r=>r.json()).then(d=>{
   };
 }).catch(e=>{
   document.getElementById('count').textContent='Failed to load papers.json';
+});
+
+document.getElementById('copyBib').addEventListener('click',function(){
+  const txt=document.getElementById('bibtex').textContent;
+  const done=()=>{
+    const s=this.querySelector('span');
+    s.textContent='Copied!';
+    setTimeout(()=>{s.textContent='Copy BibTeX';},1600);
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done,fallback);
+  }else{fallback();}
+  function fallback(){
+    const ta=document.createElement('textarea');
+    ta.value=txt; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand('copy');done();}catch(e){}
+    document.body.removeChild(ta);
+  }
 });
 </script>
 </body>
